@@ -1,0 +1,430 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device" compressed="false" pages="1">
+  <diagram id="dominio" name="Diagrama de classes">
+    <mxGraphModel dx="1440" dy="1018" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1440" pageHeight="1018" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t2" value="PUC GOIÁS  /  FUNDAMENTOS DE COMPUTAÇÃO III" parent="1" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#165E61;fontSize=14;fontStyle=1;" connectable="0">
+          <mxGeometry x="45" y="16.44" width="353.74" height="18.9" as="geometry" />
+        </mxCell>
+        <mxCell id="t3" value="GRUPO 7  /  JOÃO PEDRO E LUCAS MENDONÇA" parent="1" vertex="1" style="text;html=0;align=right;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#165E61;fontSize=14;fontStyle=1;" connectable="0">
+          <mxGeometry x="1072.13" y="16.44" width="322.87" height="18.9" as="geometry" />
+        </mxCell>
+        <mxCell id="t4" value="Diagrama de classes" parent="1" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=37;fontStyle=1;" connectable="0">
+          <mxGeometry x="45" y="38.52" width="379.96" height="49.95" as="geometry" />
+        </mxCell>
+        <mxCell id="t5" value="Condomínio Viver Bem" parent="1" vertex="1" style="text;html=0;align=right;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=22;fontStyle=0;" connectable="0">
+          <mxGeometry x="1153.68" y="50.12" width="241.32" height="29.7" as="geometry" />
+        </mxCell>
+        <mxCell id="Apartamento" value="" parent="1" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#FFFFFF;strokeColor=#435F69;container=1;collapsible=0;">
+          <mxGeometry x="45" y="106" width="240" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="Apartamento_head" value="" parent="Apartamento" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#DDEFF0;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="0.7999999999999972" y="0.7999999999999972" width="238.4" height="32.2" as="geometry" />
+        </mxCell>
+        <mxCell id="t8" value="Apartamento" parent="Apartamento" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=18;fontStyle=1;" connectable="0">
+          <mxGeometry x="56.68" y="5.28" width="126.64" height="24.3" as="geometry" />
+        </mxCell>
+        <mxCell id="Apartamento_sepm" value="" parent="Apartamento" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#435F69;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="0" y="33" width="240" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t10" value="+ calcularTaxa(): BigDecimal" parent="Apartamento" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="38.4" width="200.07" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t11" value="+ getTipo(): String" parent="Apartamento" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="58.4" width="128.38" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="Cobertura" value="" parent="1" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#FFFFFF;strokeColor=#435F69;container=1;collapsible=0;">
+          <mxGeometry x="340" y="106" width="240" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="Cobertura_head" value="" parent="Cobertura" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#DDEFF0;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="0.8000000000000114" y="0.7999999999999972" width="238.4" height="32.2" as="geometry" />
+        </mxCell>
+        <mxCell id="t14" value="Cobertura" parent="Cobertura" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=18;fontStyle=1;" connectable="0">
+          <mxGeometry x="71.25" y="5.28" width="97.5" height="24.3" as="geometry" />
+        </mxCell>
+        <mxCell id="Cobertura_sepm" value="" parent="Cobertura" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#435F69;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="0" y="33" width="240" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t16" value="+ calcularTaxa(): BigDecimal" parent="Cobertura" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="38.4" width="200.07" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t17" value="+ getTipo(): String" parent="Cobertura" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="58.4" width="128.38" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="SalaComercial" value="" parent="1" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#FFFFFF;strokeColor=#435F69;container=1;collapsible=0;">
+          <mxGeometry x="635" y="106" width="240" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="SalaComercial_head" value="" parent="SalaComercial" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#DDEFF0;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="0.7999999999999545" y="0.7999999999999972" width="238.4" height="32.2" as="geometry" />
+        </mxCell>
+        <mxCell id="t20" value="SalaComercial" parent="SalaComercial" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=18;fontStyle=1;" connectable="0">
+          <mxGeometry x="53.32" y="5.28" width="133.36" height="24.3" as="geometry" />
+        </mxCell>
+        <mxCell id="SalaComercial_sepm" value="" parent="SalaComercial" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#435F69;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="0" y="33" width="240" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t22" value="+ calcularTaxa(): BigDecimal" parent="SalaComercial" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="38.4" width="200.07" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t23" value="+ getTipo(): String" parent="SalaComercial" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="58.4" width="128.38" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="Responsavel" value="" parent="1" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#FFFFFF;strokeColor=#435F69;container=1;collapsible=0;">
+          <mxGeometry x="1050" y="106" width="345" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="Responsavel_head" value="" parent="Responsavel" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#DDEFF0;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="0.7999999999999545" y="0.7999999999999972" width="343.4" height="32.2" as="geometry" />
+        </mxCell>
+        <mxCell id="t26" value="Responsavel" parent="Responsavel" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=18;fontStyle=1;" connectable="0">
+          <mxGeometry x="113.49" y="5.28" width="118.02" height="24.3" as="geometry" />
+        </mxCell>
+        <mxCell id="Responsavel_sepa" value="" parent="Responsavel" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#435F69;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="0" y="33" width="345" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t28" value="- codigo: int" parent="Responsavel" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="38.4" width="87.37" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t29" value="- nome: String" parent="Responsavel" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="58.4" width="104.12" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t30" value="- telefone: String" parent="Responsavel" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="78.4" width="121.17" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="Unidade" value="" parent="1" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#FFFFFF;strokeColor=#435F69;container=1;collapsible=0;">
+          <mxGeometry x="295" y="265" width="490" height="194" as="geometry" />
+        </mxCell>
+        <mxCell id="Unidade_head" value="" parent="Unidade" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#DDEFF0;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="0.8000000000000114" y="0.8000000000000114" width="488.4" height="49.2" as="geometry" />
+        </mxCell>
+        <mxCell id="t33" value="classe abstrata" parent="Unidade" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#165E61;fontSize=12;fontStyle=0;" connectable="0">
+          <mxGeometry x="200.4" y="3.52" width="89.19" height="16.2" as="geometry" />
+        </mxCell>
+        <mxCell id="t34" value="Unidade" parent="Unidade" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=18;fontStyle=3;" connectable="0">
+          <mxGeometry x="206.62" y="22.28" width="76.77" height="24.3" as="geometry" />
+        </mxCell>
+        <mxCell id="Unidade_sepa" value="" parent="Unidade" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#435F69;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="0" y="50" width="490" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t36" value="- codigo: int" parent="Unidade" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="55.4" width="87.37" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t37" value="- identificacao: String" parent="Unidade" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="75.4" width="152.08" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t38" value="- taxaBase: BigDecimal" parent="Unidade" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="95.4" width="164.19" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t39" value="- responsavel: Responsavel" parent="Unidade" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="115.4" width="194.51" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="Unidade_sepm" value="" parent="Unidade" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#435F69;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="0" y="142" width="490" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t41" value="+ getTipo(): String" parent="Unidade" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=2;" connectable="0">
+          <mxGeometry x="11" y="147.4" width="120.84" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t42" value="+ calcularTaxa(): BigDecimal" parent="Unidade" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=2;" connectable="0">
+          <mxGeometry x="11" y="167.4" width="192.27" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="Taxavel" value="" parent="1" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#FFFFFF;strokeColor=#435F69;container=1;collapsible=0;">
+          <mxGeometry x="983" y="292" width="412" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="Taxavel_head" value="" parent="Taxavel" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#DDEFF0;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="0.7999999999999545" y="0.8000000000000114" width="410.4" height="49.2" as="geometry" />
+        </mxCell>
+        <mxCell id="t45" value="«interface»" parent="Taxavel" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#165E61;fontSize=12;fontStyle=0;" connectable="0">
+          <mxGeometry x="172.31" y="3.52" width="67.38" height="16.2" as="geometry" />
+        </mxCell>
+        <mxCell id="t46" value="Taxavel" parent="Taxavel" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=18;fontStyle=1;" connectable="0">
+          <mxGeometry x="168.53" y="22.28" width="74.94" height="24.3" as="geometry" />
+        </mxCell>
+        <mxCell id="Taxavel_sepm" value="" parent="Taxavel" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#435F69;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="0" y="50" width="412" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t48" value="+ calcularTaxa(): BigDecimal" parent="Taxavel" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="55.4" width="200.07" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="CobrancaMensal" value="" parent="1" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#FFFFFF;strokeColor=#435F69;container=1;collapsible=0;">
+          <mxGeometry x="45" y="540" width="391" height="197" as="geometry" />
+        </mxCell>
+        <mxCell id="CobrancaMensal_head" value="" parent="CobrancaMensal" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#DDEFF0;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="0.7999999999999972" y="0.7999999999999545" width="389.4" height="32.2" as="geometry" />
+        </mxCell>
+        <mxCell id="t51" value="CobrancaMensal" parent="CobrancaMensal" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=18;fontStyle=1;" connectable="0">
+          <mxGeometry x="117.62" y="5.28" width="155.76" height="24.3" as="geometry" />
+        </mxCell>
+        <mxCell id="CobrancaMensal_sepa" value="" parent="CobrancaMensal" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#435F69;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="0" y="33" width="391" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t53" value="- codigo: int" parent="CobrancaMensal" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="38.4" width="87.37" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t54" value="- competencia: YearMonth" parent="CobrancaMensal" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="58.4" width="190.16" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t55" value="- unidade: Unidade" parent="CobrancaMensal" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="78.4" width="139.02" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t56" value="- identificacaoUnidade: String" parent="CobrancaMensal" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="98.4" width="211.14" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t57" value="- itens: List&lt;ItemCobranca&gt;" parent="CobrancaMensal" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="118.4" width="196.38" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="CobrancaMensal_sepm" value="" parent="CobrancaMensal" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#435F69;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="0" y="145" width="391" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t59" value="+ getItens(): List&lt;ItemCobranca&gt;" parent="CobrancaMensal" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="150.4" width="231.32" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t60" value="+ getTotal(): BigDecimal" parent="CobrancaMensal" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="170.4" width="170.06" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="ReservaSalao" value="" parent="1" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#FFFFFF;strokeColor=#435F69;container=1;collapsible=0;">
+          <mxGeometry x="550" y="540" width="290" height="197" as="geometry" />
+        </mxCell>
+        <mxCell id="ReservaSalao_head" value="" parent="ReservaSalao" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#DDEFF0;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="0.7999999999999545" y="0.7999999999999545" width="288.4" height="32.2" as="geometry" />
+        </mxCell>
+        <mxCell id="t63" value="ReservaSalao" parent="ReservaSalao" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=18;fontStyle=1;" connectable="0">
+          <mxGeometry x="82.16" y="5.28" width="125.68" height="24.3" as="geometry" />
+        </mxCell>
+        <mxCell id="ReservaSalao_sepa" value="" parent="ReservaSalao" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#435F69;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="0" y="33" width="290" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t65" value="- codigo: int" parent="ReservaSalao" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="38.4" width="87.37" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t66" value="- data: LocalDate" parent="ReservaSalao" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="58.4" width="122.89" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t67" value="- valor: BigDecimal" parent="ReservaSalao" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="78.4" width="135.55" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t68" value="- unidade: Unidade" parent="ReservaSalao" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="98.4" width="139.02" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t69" value="- cancelada: boolean" parent="ReservaSalao" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="118.4" width="149.6" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="ReservaSalao_sepm" value="" parent="ReservaSalao" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#435F69;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="0" y="145" width="290" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t71" value="+ calcularTaxa(): BigDecimal" parent="ReservaSalao" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="150.4" width="200.07" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t72" value="+ cancelar(): void" parent="ReservaSalao" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="170.4" width="123.3" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="CalculadoraItensCobranca" value="" parent="1" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#FFFFFF;strokeColor=#435F69;container=1;collapsible=0;">
+          <mxGeometry x="968" y="516" width="427" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="CalculadoraItensCobranca_head" value="" parent="CalculadoraItensCobranca" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#F0F3F7;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="0.7999999999999545" y="0.7999999999999545" width="425.4" height="32.2" as="geometry" />
+        </mxCell>
+        <mxCell id="t75" value="CalculadoraItensCobranca" parent="CalculadoraItensCobranca" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=18;fontStyle=1;" connectable="0">
+          <mxGeometry x="91.97" y="5.28" width="243.06" height="24.3" as="geometry" />
+        </mxCell>
+        <mxCell id="CalculadoraItensCobranca_sepm" value="" parent="CalculadoraItensCobranca" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#435F69;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="0" y="33" width="427" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t77" value="+ calcular(unidade: Unidade, competencia: YearMonth," parent="CalculadoraItensCobranca" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="38.4" width="387.78" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t78" value="   reservas: List&lt;ReservaSalao&gt;): List&lt;ItemCobranca&gt;" parent="CalculadoraItensCobranca" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="58.4" width="371.24" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="CobrancaService" value="" parent="1" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#FFFFFF;strokeColor=#435F69;container=1;collapsible=0;">
+          <mxGeometry x="860" y="711" width="535" height="217" as="geometry" />
+        </mxCell>
+        <mxCell id="CobrancaService_head" value="" parent="CobrancaService" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#F0F3F7;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="0.7999999999999545" y="0.7999999999999545" width="533.4" height="32.2" as="geometry" />
+        </mxCell>
+        <mxCell id="t81" value="CobrancaService" parent="CobrancaService" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=18;fontStyle=1;" connectable="0">
+          <mxGeometry x="189.82" y="5.28" width="155.35" height="24.3" as="geometry" />
+        </mxCell>
+        <mxCell id="CobrancaService_sepa" value="" parent="CobrancaService" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#435F69;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="0" y="33" width="535" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t83" value="- cobrancas: List&lt;CobrancaMensal&gt;" parent="CobrancaService" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="38.4" width="252.83" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t84" value="- calculadora: CalculadoraItensCobranca" parent="CobrancaService" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="58.4" width="287.02" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="CobrancaService_sepm" value="" parent="CobrancaService" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#435F69;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="0" y="85" width="535" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t86" value="+ gerar(codigo: int, unidade: Unidade, competencia: YearMonth," parent="CobrancaService" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="90.4" width="451.34" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t87" value="   reservas: List&lt;ReservaSalao&gt;): CobrancaMensal" parent="CobrancaService" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="110.4" width="348.67" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t88" value="+ buscar(codigo: int): CobrancaMensal" parent="CobrancaService" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="130.4" width="272.37" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t89" value="+ listar(competencia: YearMonth): List&lt;CobrancaMensal&gt;" parent="CobrancaService" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="150.4" width="403.69" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t90" value="+ possuiCobranca(codigoUnidade: int): boolean" parent="CobrancaService" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="170.4" width="336.45" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t91" value="+ possuiCobranca(codigoUnidade: int, competencia: YearMonth): boolean" parent="CobrancaService" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="190.4" width="519.46" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="ItemCobranca" value="" parent="1" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#FFFFFF;strokeColor=#435F69;container=1;collapsible=0;">
+          <mxGeometry x="45" y="838" width="391" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="ItemCobranca_head" value="" parent="ItemCobranca" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#DDEFF0;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="0.7999999999999972" y="0.7999999999999545" width="389.4" height="32.2" as="geometry" />
+        </mxCell>
+        <mxCell id="t94" value="ItemCobranca" parent="ItemCobranca" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=18;fontStyle=1;" connectable="0">
+          <mxGeometry x="128.96" y="5.28" width="133.09" height="24.3" as="geometry" />
+        </mxCell>
+        <mxCell id="ItemCobranca_sepa" value="" parent="ItemCobranca" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#435F69;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="0" y="33" width="391" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t96" value="- descricao: String" parent="ItemCobranca" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="38.4" width="129.85" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t97" value="- valor: BigDecimal" parent="ItemCobranca" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="11" y="58.4" width="135.55" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="Apartamento_Unidade" edge="1" source="Apartamento" target="Unidade" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#435F69;strokeWidth=1.7;dashed=0;endArrow=block;endFill=0;startArrow=none;startFill=1;endSize=12;startSize=12;exitX=0.5;exitY=1.0;entryX=0.17346938775510204;entryY=0.0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="165" y="225" />
+              <mxPoint x="380" y="225" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Cobertura_Unidade" edge="1" source="Cobertura" target="Unidade" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#435F69;strokeWidth=1.7;dashed=0;endArrow=block;endFill=0;startArrow=none;startFill=1;endSize=12;startSize=12;exitX=0.5;exitY=1.0;entryX=0.336734693877551;entryY=0.0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SalaComercial_Unidade" edge="1" source="SalaComercial" target="Unidade" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#435F69;strokeWidth=1.7;dashed=0;endArrow=block;endFill=0;startArrow=none;startFill=1;endSize=12;startSize=12;exitX=0.5;exitY=1.0;entryX=0.8469387755102041;entryY=0.0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="755" y="225" />
+              <mxPoint x="710" y="225" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Unidade_Responsavel" edge="1" source="Unidade" target="Responsavel" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#435F69;strokeWidth=1.7;dashed=0;endArrow=none;endFill=0;startArrow=none;startFill=1;endSize=12;startSize=12;exitX=1.0;exitY=0.08762886597938144;entryX=0.0;entryY=0.5333333333333333;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="908" y="282" />
+              <mxPoint x="908" y="162" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t102" value="0..*" parent="1" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#165E61;fontSize=14;fontStyle=1;" connectable="0">
+          <mxGeometry x="798" y="260.44" width="29.6" height="18.9" as="geometry" />
+        </mxCell>
+        <mxCell id="t103" value="1" parent="1" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#165E61;fontSize=14;fontStyle=1;" connectable="0">
+          <mxGeometry x="1030" y="139.44" width="13.99" height="18.9" as="geometry" />
+        </mxCell>
+        <mxCell id="t104" value="responde por" parent="1" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#165E61;fontSize=14;fontStyle=0;" connectable="0">
+          <mxGeometry x="924" y="137.44" width="94.7" height="18.9" as="geometry" />
+        </mxCell>
+        <mxCell id="Unidade_Taxavel" edge="1" source="Unidade" target="Taxavel" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#435F69;strokeWidth=1.7;dashed=1;endArrow=block;endFill=0;startArrow=none;startFill=1;endSize=12;startSize=12;exitX=1.0;exitY=0.4381443298969072;entryX=0.0;entryY=0.7073170731707317;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t106" value="implementa" parent="1" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#165E61;fontSize=14;fontStyle=0;" connectable="0">
+          <mxGeometry x="832" y="325.44" width="84.74" height="18.9" as="geometry" />
+        </mxCell>
+        <mxCell id="CobrancaMensal_Unidade" edge="1" source="CobrancaMensal" target="Unidade" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#435F69;strokeWidth=1.7;dashed=0;endArrow=none;endFill=0;startArrow=none;startFill=1;endSize=12;startSize=12;exitX=0.7953964194373402;exitY=0.0;entryX=0.12448979591836734;entryY=1.0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t108" value="1" parent="1" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#165E61;fontSize=14;fontStyle=1;" connectable="0">
+          <mxGeometry x="365" y="463.44" width="13.99" height="18.9" as="geometry" />
+        </mxCell>
+        <mxCell id="t109" value="0..*" parent="1" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#165E61;fontSize=14;fontStyle=1;" connectable="0">
+          <mxGeometry x="365" y="515.44" width="29.6" height="18.9" as="geometry" />
+        </mxCell>
+        <mxCell id="t110" value="emitida para" parent="1" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#165E61;fontSize=14;fontStyle=0;" connectable="0">
+          <mxGeometry x="240" y="488.44" width="88.77" height="18.9" as="geometry" />
+        </mxCell>
+        <mxCell id="ReservaSalao_Unidade" edge="1" source="ReservaSalao" target="Unidade" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#435F69;strokeWidth=1.7;dashed=0;endArrow=none;endFill=0;startArrow=none;startFill=1;endSize=12;startSize=12;exitX=0.3448275862068966;exitY=0.0;entryX=0.7244897959183674;entryY=1.0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t112" value="1" parent="1" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#165E61;fontSize=14;fontStyle=1;" connectable="0">
+          <mxGeometry x="658" y="463.44" width="13.99" height="18.9" as="geometry" />
+        </mxCell>
+        <mxCell id="t113" value="0..*" parent="1" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#165E61;fontSize=14;fontStyle=1;" connectable="0">
+          <mxGeometry x="658" y="515.44" width="29.6" height="18.9" as="geometry" />
+        </mxCell>
+        <mxCell id="t114" value="vinculada a" parent="1" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#165E61;fontSize=14;fontStyle=0;" connectable="0">
+          <mxGeometry x="678" y="488.44" width="79.52" height="18.9" as="geometry" />
+        </mxCell>
+        <mxCell id="ReservaSalao_Taxavel" edge="1" source="ReservaSalao" target="Taxavel" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#435F69;strokeWidth=1.7;dashed=1;endArrow=block;endFill=0;startArrow=none;startFill=1;endSize=12;startSize=12;exitX=1.0;exitY=0.16751269035532995;entryX=0.21601941747572814;entryY=1.0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="910" y="573" />
+              <mxPoint x="910" y="423" />
+              <mxPoint x="1072" y="423" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t116" value="implementa" parent="1" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#165E61;fontSize=14;fontStyle=0;" connectable="0">
+          <mxGeometry x="928" y="397.44" width="84.74" height="18.9" as="geometry" />
+        </mxCell>
+        <mxCell id="CalculadoraItensCobranca_Taxavel" edge="1" source="CalculadoraItensCobranca" target="Taxavel" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#435F69;strokeWidth=1.7;dashed=1;endArrow=open;endFill=0;startArrow=none;startFill=1;endSize=12;startSize=12;exitX=0.6370023419203747;exitY=0.0;entryX=0.6237864077669902;entryY=1.0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t118" value="calcula via" parent="1" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#165E61;fontSize=14;fontStyle=0;" connectable="0">
+          <mxGeometry x="1250" y="436.44" width="72.55" height="18.9" as="geometry" />
+        </mxCell>
+        <mxCell id="CobrancaService_CalculadoraItensCobranca" edge="1" source="CobrancaService" target="CalculadoraItensCobranca" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#435F69;strokeWidth=1.7;dashed=0;endArrow=none;endFill=0;startArrow=none;startFill=1;endSize=12;startSize=12;exitX=0.7289719626168224;exitY=0.0;entryX=0.6604215456674473;entryY=1.0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t120" value="1" parent="1" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#165E61;fontSize=14;fontStyle=1;" connectable="0">
+          <mxGeometry x="1259" y="606.44" width="13.99" height="18.9" as="geometry" />
+        </mxCell>
+        <mxCell id="t121" value="1" parent="1" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#165E61;fontSize=14;fontStyle=1;" connectable="0">
+          <mxGeometry x="1259" y="687.44" width="13.99" height="18.9" as="geometry" />
+        </mxCell>
+        <mxCell id="t122" value="delega o cálculo" parent="1" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#165E61;fontSize=14;fontStyle=0;" connectable="0">
+          <mxGeometry x="1097" y="645.44" width="110.26" height="18.9" as="geometry" />
+        </mxCell>
+        <mxCell id="CobrancaService_CobrancaMensal" edge="1" source="CobrancaService" target="CobrancaMensal" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#435F69;strokeWidth=1.7;dashed=1;endArrow=open;endFill=0;startArrow=none;startFill=1;endSize=12;startSize=12;exitX=0.0;exitY=0.4055299539170507;entryX=1.0;entryY=0.7106598984771574;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="473" y="799" />
+              <mxPoint x="473" y="680" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t124" value="«create»  cria" parent="1" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#165E61;fontSize=14;fontStyle=0;" connectable="0">
+          <mxGeometry x="645" y="774.44" width="91.72" height="18.9" as="geometry" />
+        </mxCell>
+        <mxCell id="CobrancaMensal_ItemCobranca" edge="1" source="CobrancaMensal" target="ItemCobranca" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#435F69;strokeWidth=1.7;dashed=0;endArrow=none;endFill=0;startArrow=diamond;startFill=1;endSize=12;startSize=12;exitX=0.42710997442455245;exitY=1.0;entryX=0.42710997442455245;entryY=0.0;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t126" value="1" parent="1" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#165E61;fontSize=14;fontStyle=1;" connectable="0">
+          <mxGeometry x="226" y="741.44" width="13.99" height="18.9" as="geometry" />
+        </mxCell>
+        <mxCell id="t127" value="1..*" parent="1" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#165E61;fontSize=14;fontStyle=1;" connectable="0">
+          <mxGeometry x="226" y="817.44" width="29.6" height="18.9" as="geometry" />
+        </mxCell>
+        <mxCell id="t128" value="contém" parent="1" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#165E61;fontSize=14;fontStyle=0;" connectable="0">
+          <mxGeometry x="233" y="787.44" width="55.53" height="18.9" as="geometry" />
+        </mxCell>
+        <mxCell id="regua" value="" parent="1" vertex="1" style="rounded=0;html=0;strokeWidth=1.4;fillColor=#435F69;strokeColor=none;container=1;collapsible=0;">
+          <mxGeometry x="45" y="949" width="1350" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t130" value="Leitura" parent="1" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#165E61;fontSize=15;fontStyle=1;" connectable="0">
+          <mxGeometry x="45" y="958.4" width="60.16" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t131" value="Triângulo vazio: herança (linha contínua) ou implementação (tracejada).   Losango cheio: composição.   Seta aberta tracejada: dependência." parent="1" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#182F3A;fontSize=15;fontStyle=0;" connectable="0">
+          <mxGeometry x="112" y="958.4" width="975.98" height="20.25" as="geometry" />
+        </mxCell>
+        <mxCell id="t132" value="+ público     - privado     Itálico: classe ou operação abstrata.     0..* = zero ou mais     1..* = um ou mais.     A figura destaca os membros usados na cobrança." parent="1" vertex="1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;fontFamily=Open Sans;fontColor=#435F69;fontSize=14;fontStyle=0;" connectable="0">
+          <mxGeometry x="45" y="983.44" width="1016.7" height="18.9" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

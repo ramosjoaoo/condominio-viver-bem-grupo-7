@@ -1,0 +1,5 @@
+*.class
+/compilacao.*
+/compilacao-*/
+/dados/*.lock
+/dados/condominio-*.tmp
